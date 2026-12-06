@@ -18,6 +18,7 @@ const guide: DefaultTheme.SidebarItem[] = [
     text: '指南',
     items: [
       { text: '总览', link: '/guide/index' },
+      { text: '复制人', link: '/guide/fzr' },
       { text: '建造', link: '/build/index' },
       { text: '间歇泉', link: '/geyser/index' },
       { text: '种植', link: '/crop/index' },
